@@ -1,0 +1,72 @@
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.AssemblyReference.cache
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt_CRUDSQL.Form1.resources
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.GenerateResource.cache
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.AssemblyInfoInputs.cache
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.AssemblyInfo.cs
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.CoreCompileInputs.cache
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.exe
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.deps.json
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.runtimeconfig.json
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.pdb
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.CopyComplete
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\refint\Projekt CRUDSQL.dll
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.pdb
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.genruntimeconfig.cache
+C:\Users\stani\Desktop\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\ref\Projekt CRUDSQL.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\refint\Projekt CRUDSQL.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.pdb
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.exe
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.deps.json
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.runtimeconfig.json
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.pdb
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.AssemblyReference.cache
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt_CRUDSQL.Form1.resources
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.GenerateResource.cache
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.AssemblyInfoInputs.cache
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.AssemblyInfo.cs
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.CoreCompileInputs.cache
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.CopyComplete
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.genruntimeconfig.cache
+C:\Users\Jakub\Desktop\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\ref\Projekt CRUDSQL.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.exe
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.deps.json
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.runtimeconfig.json
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\Projekt CRUDSQL.pdb
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.AssemblyReference.cache
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt_CRUDSQL.Form1.resources
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.GenerateResource.cache
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.AssemblyInfoInputs.cache
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.AssemblyInfo.cs
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.CoreCompileInputs.cache
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.csproj.CopyComplete
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\refint\Projekt CRUDSQL.dll
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.pdb
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\Projekt CRUDSQL.genruntimeconfig.cache
+C:\Users\pepe2\OneDrive\Pulpit\STUDIA\Projek_-_CRUDSQL\Projek - CRUDSQL\Aplikacja CRUD C#\Projekt CRUDSQL\Projekt CRUDSQL\obj\Debug\net6.0-windows\ref\Projekt CRUDSQL.dll

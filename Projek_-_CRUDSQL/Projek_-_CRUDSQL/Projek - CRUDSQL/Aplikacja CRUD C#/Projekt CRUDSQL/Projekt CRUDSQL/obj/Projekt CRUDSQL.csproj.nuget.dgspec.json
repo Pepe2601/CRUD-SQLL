@@ -1,0 +1,81 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\pepe2\\OneDrive\\Pulpit\\STUDIA\\Projek_-_CRUDSQL\\Projek - CRUDSQL\\Aplikacja CRUD C#\\Projekt CRUDSQL\\Projekt CRUDSQL\\Projekt CRUDSQL.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\pepe2\\OneDrive\\Pulpit\\STUDIA\\Projek_-_CRUDSQL\\Projek - CRUDSQL\\Aplikacja CRUD C#\\Projekt CRUDSQL\\Projekt CRUDSQL\\Projekt CRUDSQL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\pepe2\\OneDrive\\Pulpit\\STUDIA\\Projek_-_CRUDSQL\\Projek - CRUDSQL\\Aplikacja CRUD C#\\Projekt CRUDSQL\\Projekt CRUDSQL\\Projekt CRUDSQL.csproj",
+        "projectName": "Projekt CRUDSQL",
+        "projectPath": "C:\\Users\\pepe2\\OneDrive\\Pulpit\\STUDIA\\Projek_-_CRUDSQL\\Projek - CRUDSQL\\Aplikacja CRUD C#\\Projekt CRUDSQL\\Projekt CRUDSQL\\Projekt CRUDSQL.csproj",
+        "packagesPath": "C:\\Users\\pepe2\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\pepe2\\OneDrive\\Pulpit\\STUDIA\\Projek_-_CRUDSQL\\Projek - CRUDSQL\\Aplikacja CRUD C#\\Projekt CRUDSQL\\Projekt CRUDSQL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\pepe2\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0-windows7.0": {
+            "targetAlias": "net6.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0-windows7.0": {
+          "targetAlias": "net6.0-windows",
+          "dependencies": {
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.5, )"
+            },
+            "runtime.native.System.Data.SqlClient.sni": {
+              "target": "Package",
+              "version": "[4.7.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.102\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
